@@ -2,14 +2,21 @@
 //  AdvistaSplashAdapter.h
 //  jiaadsapp
 //
-//  Created by 苹果 on 2025/10/11.
+//  Created by 苹果 on 2026/1/20.
 //
 
 #import <Foundation/Foundation.h>
+#import "AdvistaBaseAdapter.h"
+#import "AnyThinkSDK/AnyThinkSDK.h"
+#import "advista/advista.h"
 
 NS_ASSUME_NONNULL_BEGIN
 
-@interface AdvistaSplashAdapter : NSObject
+@interface AdvistaSplashAdapter : AdvistaBaseAdapter<ATBaseSplashAdapterProtocol>
+
+@property (nonatomic, strong) UIView * containerView;
+
+@property (nonatomic, strong) AdvistaTemplateAd *splashAd;
 
 @end
 

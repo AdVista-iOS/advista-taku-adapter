@@ -2,16 +2,19 @@
 //  AdvistaRewardAdapter.h
 //  jiaadsapp
 //
-//  Created by AI Assistant on 2025/1/27.
+//  Created by 苹果 on 2026/1/21.
 //
 
-#import <Foundation/Foundation.h>
+#import "AdvistaBaseAdapter.h"
+#import <AnyThinkSDK/AnyThinkSDK.h>
+#import "advista/advista.h"
 
 NS_ASSUME_NONNULL_BEGIN
 
-@interface AdvistaRewardAdapter : NSObject
+@interface AdvistaRewardAdapter : AdvistaBaseAdapter<ATBaseRewardedAdapterProtocol>
+
+@property (nonatomic, strong) AdvistaTemplateAd *rewardAd;
 
 @end
 
 NS_ASSUME_NONNULL_END
-
