@@ -9,7 +9,6 @@
 #import "AdvistaBaseAdapter.h"
 #import "AdvistaNativeObject.h"
 #import "advista/advista.h"
-#import "AdvistaNativeVideoPlayerView.h"
 
 
 @implementation AdvistaNativeDelegate
